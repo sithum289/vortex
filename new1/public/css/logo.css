@@ -1,0 +1,39 @@
+@font-face {
+    font-family: 'Ethnocentric';
+    src: url('../fonts/ethnocentric.ttf') format('truetype');
+}
+
+#logo{
+    padding: 10px;
+    margin-left: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#v{
+    color: rgb(39, 114, 234);
+}
+
+#logo{
+    font-family: 'Ethnocentric', sans-serif;
+    color: black;
+}
+
+.dark #logo{
+    font-family: 'Ethnocentric', sans-serif;
+    color: white;
+}
+
+.dark h1{
+    color: white;
+}
+
+
+@media(max-width:500px){
+    #logo{
+        font-size: 10px;
+        margin-left: 30px;
+        margin-top: 10px;
+        padding: 0;
+     }
+
+}

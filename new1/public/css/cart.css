@@ -1,0 +1,51 @@
+#btn{
+    background-color: rgb(51, 156, 51);
+    width: 200px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: rgba(255, 255, 255, 0.84);
+    font-weight: 10px;
+    border-radius: 7px;
+    border-width: 0px;
+    font-size: large;
+    margin-left: 45%;
+    margin-top: 100px;
+    margin-top: -22%;}
+
+.dark #btn{
+    background-color: rgb(49, 154, 49);
+
+}
+
+@media(max-width:800px){
+    #btn{
+        background-color: rgb(51, 156, 51);
+        width: 160px;
+        padding: 7px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        color: rgba(255, 255, 255, 0.84);
+        font-weight: 10px;
+        border-radius: 7px;
+        border-width: 0px;
+        font-size: 15px;
+        margin-top: 35px;
+        margin-left: 55%;
+    }
+}
+
+@media(max-width:300px){
+    #btn{
+        background-color: rgb(51, 156, 51);
+        width: 160px;
+        padding: 7px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        color: rgba(255, 255, 255, 0.84);
+        font-weight: 10px;
+        border-radius: 7px;
+        border-width: 0px;
+        font-size: 15px;
+        margin-top: 30px;
+        margin-left: 55%;
+    }
+}
+

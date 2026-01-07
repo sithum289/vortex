@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Session;
+
+class AuthCheck
+{
+    public function handle(Request $request, Closure $next)
+    {
+        if (!Session::has('login') || Session::get('login') !== true) {
+            return redirect('/login')->with('error', 'Access denied. Please log in first.');
+        }
+        return $next($request);
+    }
+}

@@ -1,0 +1,149 @@
+#container1{
+    background-color: rgb(59, 59, 60);
+    height: 140px;
+    border-radius: 10px;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex-wrap: wrap;
+}
+
+
+#logo{
+    color: aliceblue;
+    width: 10%;
+    margin-left: 30px;
+    padding: 20px;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: 2s;
+}
+
+.dark #logo{
+    color: white;
+    transition: 2s;
+}
+
+#v{
+    color: rgb(39, 114, 234);
+}
+
+ul{
+    float: right;
+    list-style: none;
+    margin-right: 50px;
+    display: flex;
+    gap: 60px;
+    margin-top: -40px;
+    font-size: 20px;
+
+}
+
+ ul li a{
+    color: white;
+    padding: 7px 13px;
+    border-radius: 8px;
+    position: inherit;
+}
+
+a:hover{
+    background: rgba(103, 104, 104, 0.79);
+    transition: .5s;
+
+}
+
+#bar{
+    float: right;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 8px;
+    margin-top: -40px;
+    display: none;
+}
+
+#bar:hover{
+    background: rgb(103, 104, 104);
+    transition: .5s;
+
+}
+#check{
+    display: none;
+}
+
+#lbt{
+    width: 10%;
+    margin-right: 10%;
+    margin-left: auto;
+    margin-top: 30px;
+    height: 15%;
+}
+
+
+@media(max-width: 952px){
+
+
+    li a{
+        font-size: 17px;
+    }
+
+    #logo{
+        width: 5%;
+        font-size: medium;
+    }
+}
+
+@media(max-width: 852px){
+    #bar{
+        display: block;
+
+    }
+    ul{
+        position: fixed;
+        width: 20%;
+        height: auto;
+        background-color: rgb(95, 95, 97);
+        top: 154px;
+        right: -150%;
+        text-align: left;
+        display: block;
+        transition: all .5s;
+        border-radius: 10px;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    li{
+        padding: 5px;
+    }
+
+
+    #list{
+        margin: 16px 0;
+    }
+
+    #bar:hover{
+        background: rgb(103, 104, 104);
+        transition: .5s;
+
+    }
+
+    .dark ul{
+        background-color: rgb(69, 69, 73);
+    }
+
+
+
+    ul.active{
+        right: 0;
+    }
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+

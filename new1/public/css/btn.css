@@ -1,0 +1,15 @@
+#lg{
+    width: 90px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: rgb(59, 59, 60);
+    color: rgba(240, 248, 255, 0.872);
+    font-size: 15px;
+}
+
+.dark #lg{
+    background-color: rgba(0, 0, 0, 0.32);
+    color: rgba(255, 255, 255, 0.879);
+}
+
+

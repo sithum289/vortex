@@ -1,0 +1,303 @@
+#container1{
+    background-color: rgba(59, 59, 60, 0.265);
+    height: 140px;
+    border-radius: 10px;
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    flex-wrap: wrap;
+}
+
+
+#logo{
+    color: black;
+    width: 10%;
+    margin-left: 30px;
+    padding: 20px;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: 2s;
+}
+
+.dark #logo{
+    color: white;
+    transition: 2s;
+}
+
+#v{
+    color: rgb(39, 114, 234);
+}
+
+ul{
+    float: right;
+    list-style: none;
+    margin-right: 50px;
+    display: flex;
+    gap: 60px;
+    margin-top: -40px;
+    font-size: 20px;
+    position: relative;
+    z-index: 9999;
+}
+
+
+ ul li a{
+    color: black;
+    padding: 7px 13px;
+    border-radius: 8px;
+    position: inherit;
+}
+
+a:hover{
+    background: rgb(103, 104, 104);
+    transition: 1s;
+
+}
+
+#bar{
+    float: right;
+    color: black;
+    padding: 7px 13px;
+    border-radius: 8px;
+    margin-top: -40px;
+    display: none;
+}
+
+.dark #bar{
+    color: white;
+}
+
+#bar:hover{
+    background: rgb(84, 84, 84);
+    transition: 3s;
+}
+
+#check{
+    display: none;
+}
+
+#lbt{
+    width: 10%;
+    margin-right: 10%;
+    margin-left: auto;
+    margin-top: 30px;
+    height: 15%;
+}
+
+.dark ul li a{
+    color: white;
+}
+
+
+@media(max-width: 952px){
+
+
+    li a{
+        font-size: 17px;
+    }
+
+    #logo{
+        width: 5%;
+        font-size: medium;
+    }
+    #bar{
+        display: block;
+
+    }
+    ul{
+        position: fixed;
+        width: 20%;
+        height: auto;
+        background-color: rgba(95, 95, 97, 0.621);
+        top: 154px;
+        right: -150%;
+        text-align: left;
+        display: block;
+        transition: all .5s;
+        border-radius: 10px;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    li{
+        padding: 5px;
+    }
+
+
+    #bar:hover{
+        background: rgb(93, 95, 95);
+        transition: .5s;
+
+    }
+
+    .dark ul{
+        background-color: rgba(69, 69, 73, 0.642);
+    }
+
+
+
+    ul.active{
+        right: 0;
+    }
+
+
+    #list{
+        gap: 2px;
+    }
+
+
+}
+
+@media(max-width: 852px){
+    #bar{
+        display: block;
+
+    }
+    ul{
+        position: fixed;
+        width: 20%;
+        height: auto;
+        background-color: rgba(95, 95, 97, 0.621);
+        top: 154px;
+        right: -150%;
+        text-align: left;
+        display: block;
+        transition: all .5s;
+        border-radius: 10px;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    li{
+        padding: 5px;
+    }
+
+
+    #bar:hover{
+        background: rgb(93, 95, 95);
+        transition: .5s;
+
+    }
+
+    .dark ul{
+        background-color: rgba(69, 69, 73, 0.642);
+    }
+
+
+
+    ul.active{
+        right: 0;
+    }
+
+
+    #list{
+        gap: 2px;
+    }
+
+
+}
+
+@media(max-width: 500px){
+
+    #bar{
+        display: block;
+
+    }
+    ul{
+        position: fixed;
+        width: 30%;
+        height: auto;
+        background-color: rgba(95, 95, 97, 0.621);
+        top: 150px;
+        right: -55%;
+        text-align: left;
+        display: block;
+        transition: all .5s;
+        border-radius: 10px;
+        flex-direction: column;
+        padding: 5px;
+    }
+
+    li a{
+        font-size: 10px;
+    }
+
+
+    #bar:hover{
+        background: rgb(93, 95, 95);
+        transition: .5s;
+
+    }
+
+    .dark ul{
+        background-color: rgba(69, 69, 73, 0.642);
+    }
+
+
+
+    ul.active{
+        right: 0;
+    }
+
+
+    #list{
+        gap: 2px;
+    }
+
+    #logo{
+       font-size: 10px;
+       margin-left: 30px;
+       margin-top: 10px;
+       padding: 0;
+    }
+
+    #modebtn{
+        size: 100px;
+    }
+
+    #container1{
+        height: 80px;
+    }
+
+    #i{
+       margin-right: 5px;
+      margin-top: 30px;
+      size: 5px;
+    }
+
+    #modebtn{
+        margin-top: 10px;
+        padding: 0;
+    }
+
+    #check{
+        display: none;
+    }
+
+    #bar{
+        border: none;
+        height: fit-content;
+        width: auto;
+        padding: 0;
+        margin-top: -25px;
+    }
+
+    #bar:hover{
+        height: 1px;
+        background-color: transparent;
+    }
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+#dr{
+    font-size: 18px;
+}
+
+

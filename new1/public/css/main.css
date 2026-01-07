@@ -1,0 +1,146 @@
+#container{
+    flex-wrap: wrap;
+    display: grid;
+}
+
+body{
+    color: white;
+    transition: 2s;
+}
+
+.dark{
+    transition: 2s;
+}
+
+
+@media(max-width: 500px){
+    #row1{
+        margin-top: 30px;
+    }
+
+    #banner{
+        width: 95%;
+        height: 130px;
+    }
+
+    #bh{
+        font-size: 12px;
+        line-height: 1;
+        margin-left: 20px;
+    }
+
+    #in .im{
+        margin-top: 50px;
+        height: 50px;
+        width: 30px;
+        padding: 0;
+    }
+
+    .dark #banner{
+        width: 95%;
+        height: 130px;
+    }
+
+    .dark #bh{
+        font-size: 12px;
+        line-height: 1;
+        margin-left: 20px;
+    }
+
+    .dark #in .im{
+        margin-top: 50px;
+        height: 50px;
+        width: 30px;
+        padding: 0;
+    }
+
+
+}
+
+
+#col1{
+    width: 20%;
+    height: 250px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.436);
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    width: fit-content;
+    margin-bottom: 15px;
+    background-color: rgba(240, 248, 255, 0.443);
+}
+
+#row1{
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+   display: flex;
+   text-align: center;
+   flex-wrap: wrap;
+    width: 100%;
+}
+
+#c1{
+    width: 70%;
+    height: 65%;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: red;
+    flex-wrap: wrap;
+}
+
+a{
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: black;
+    flex-wrap: wrap;
+}
+
+#img{
+    height: 115%;
+    width: 100%;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+body{
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    backdrop-filter: 100px;
+}
+
+p{
+    text-align: left;
+    margin-left: 20px;
+    flex-wrap: wrap;
+}
+
+
+.dark #col1 a {
+    background-color: #121212;
+    color: rgba(252, 247, 247, 0.879);
+}
+
+.dark #col1{
+    background-color: rgba(49, 50, 50, 0.151);
+}
+
+.dark #c1{
+    background-color: rgb(67, 68, 70);
+}
+
+@media(max-width: 1300px){
+    #row1{
+        margin-top: 30px;
+
+    }
+}
+
+
+

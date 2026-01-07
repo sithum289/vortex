@@ -1,0 +1,51 @@
+
+#modebtn{
+    fill: var(--primary-color);
+    background-color: rgba(59, 59, 60, 0);
+    color: black;
+    border-radius: 8px;
+    border: none;
+    font-size: large;
+    width: auto;
+    height: auto;
+    margin-left: auto;
+    margin-right: 25px;
+    margin-top: 25px;
+    margin-left: auto;
+    text-align: right;
+    float: right;
+    padding: 10px;
+}
+
+.dark #modebtn{
+    color: white;
+}
+
+#sun {
+    display: none;
+}
+
+body.dark {
+    background-color: rgba(0, 0, 0, 0.863);
+}
+
+#modebtn:hover{
+    background: rgb(103, 104, 104);
+    transition: .5s;
+
+}
+
+
+
+@media(max-width: 500px){
+     #modebtn{
+        margin-top: 7px;
+        size: 100px;
+        padding: 2px;
+    }
+
+    #modebtn:hover{
+        background-color: transparent;
+    }
+
+}
